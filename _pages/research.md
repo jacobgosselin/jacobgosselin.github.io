@@ -20,7 +20,7 @@ In the universe of US public firms between 1980 and 2019, we find (1) a rise in 
 
 </details>
 
-[Slides](https://jacobgosselin.github.io/files/NegEarnings_DemandShifting_Slides.pdf), [Paper](https://jacobgosselin.github.io/files/NegEarnings_DemandShifting.pdf) (out of date, new draft coming soon!)<br>
+[Slides](https://jacobgosselin.github.io/files/Losses_DemandShifting_Slides.pdf), [Paper](https://jacobgosselin.github.io/files/NegEarnings_DemandShifting.pdf) (out of date, new draft coming soon!)<br>
 **Presentations**: Federal Reserve Board of Governors (2026)
 
 ## Sector-Specific Substitution and the Effect of Sectoral Shocks
