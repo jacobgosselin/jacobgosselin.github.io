@@ -9,19 +9,19 @@ redirect_from:
 
 # Working Papers
 
-## The Rise of Long Run Losses, Intangible Deepening, and Demand Shifting Investment
+## Sharing Across Customers: Superstars Growing at a Loss
 
 Joint with [Dalton Rongxuan Zhang](https://sites.google.com/view/daltonrxzhang/dalton-zhang)<br>
 Last updated: August 2026
 <details>
 <summary>Abstract</summary>
 <!-- <br> -->
-In the universe of US public firms between 1980 and 2019, we find (1) a rise in intangible investment in both R&D and sales and marketing relative to traditional physical capital expenditures, (2) a rise in the revenue elasticities of intangible capital stocks relative to physical capital and labor, and (3) a rise in the average number of consecutive years a firm reports negative profits, driven by firms outspending revenue for more consecutive years early in their lifecycle. We rationalize these trends with a model of heterogenous firms investing in physical capital, intangible capital, and customer capital. In our model, we treat intangible capital as non-rival across customers, e.g. the physical capital and labor embodied in an iPhone isn't shared across Apple's customers, but the intangible capital of IOS is. This assumption links the returns of both intangible capital and customer capital to the output elasticity of intangible capital. With a specified demand system, we can recover the structural parameters that determine revenue elasticities in rolling windows, fully estimating the production function while accounting for customer capital's role in determining revenue. We find that the output elasticity of intangible capital has risen since 1980, which in our model can account for each of the trends we document: First, firms invest more in intangible capital *and* customer capital capital. Second, more firms lose more money early in their life because they want to grow larger customer bases and don’t internalize that customer investment is business stealing. We also get some spreading of the sales distribution and an increase in the Gini coefficient of sales through this novel pathway of production technology shifts changing customer accumulation decisions. 
+US Public Firms are (1) taking longer to generate a positive cash flow and (2) spending more on R&D and sales and marketing, versus 50 years ago. We additionally find that the revenue elasticities of accumulated R&D and sales and marketing have risen relative to traditional inputs over this period, by structurally estimating the revenue production function with constructed knowledge capital and customer capital stocks. To consider these phenomena, we develop a model of heterogeneous firms investing in physical, knowledge, and customer capital. We treat knowledge capital as partially shareable across customers in production, so customer capital shifts firms’ demand curves and expands the measure over which knowledge capital is shared. This mechanism links the returns of both intangible capital stocks to the output elasticity of knowledge capital, and connects our trends with the rise of superstar firms. As the output elasticity of knowledge capital rises (e.g. goods become more a product of inputs like software), the revenue elasticities of knowledge and customer capital rise, spending recomposes, and the effective returns to scale of production go up since more of its inputs are shareable across customers. This drives productive firms to invest more aggressively early in their life, remaining cash flow negative for longer and eventually growing to be a larger share of sales. This rise of superstar firms is independent of traditional market power and the underlying productivity distribution; it increases TFP, and makes the returns of a value-weighted equity index more exposed to idiosyncratic shocks. Our estimated path of revenue production accounts for most of the rise of long run losses and spending recomposition, and generates an 11.1% increase in the top 1% sales share, which raises TFP by 12.3% and raises the variance of returns to an SP500 proxy by 77%.
 
 </details>
 
-[Slides](https://jacobgosselin.github.io/files/Losses_DemandShifting_Slides.pdf), [Paper](https://jacobgosselin.github.io/files/NegEarnings_DemandShifting.pdf) (out of date, new draft coming soon!)<br>
-**Presentations**: Federal Reserve Board of Governors (2026)
+[Slides](https://jacobgosselin.github.io/files/Shareability&SuperstarLosses.pdf), [Paper](https://jacobgosselin.github.io/files/NegEarnings_DemandShifting.pdf) (very out of date, new draft coming soon!)<br>
+**Presentations**: Federal Reserve Board of Governors (2026), Federal Reserve Bank of Chicago (2026)
 
 ## Sector-Specific Substitution and the Effect of Sectoral Shocks
 Last updated: June 2026
